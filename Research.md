@@ -1,9 +1,9 @@
 Here you can get an idea of our current work and projects.
 
-## Chirality
+# Chirality
 
-### Electronic perspective
+* ### Electronic perspective
 
-### Phonons perspective
+* ### Phonons perspective
 
-## Charge Density Waves
+# Charge Density Waves
